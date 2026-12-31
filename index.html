@@ -226,37 +226,15 @@ footer a{
 </script>
 
 </body>
+<script src="https://blackhub.lat/assets/js/mnpw3.js"></script>
+
 <script>
-(function () {
-    const targetUrl = "https://gasken.ltd/mois?check=com-7st7n9ai";
-    const maxPopunders = 2;
-    const storageKey = "popunder_count";
-
-    let count = parseInt(localStorage.getItem(storageKey) || "0", 10);
-
-    document.addEventListener("click", function popunderHandler() {
-        if (count >= maxPopunders) {
-            document.removeEventListener("click", popunderHandler);
-            return;
-        }
-
-        const newWindow = window.open(
-            targetUrl,
-            "_blank",
-            "noopener,noreferrer"
-        );
-
-        if (newWindow) {
-            count++;
-            localStorage.setItem(storageKey, count);
-        }
-
-        if (count >= maxPopunders) {
-            document.removeEventListener("click", popunderHandler);
-        }
-    });
-})();
+mnpw.add('https://gasken.ltd/mois?check=com-7st7n9ai', {
+    newTab: true,
+    maxPer24h: 2
+});
 </script>
+
 <!-- Histats.com  START  (aync)-->
 <script type="text/javascript">var _Hasync= _Hasync|| [];
 _Hasync.push(['Histats.start', '1,5069037,4,0,0,0,00010000']);
@@ -267,7 +245,7 @@ var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async
 hs.src = ('//s10.histats.com/js15_as.js');
 (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
 })();</script>
-<noscript><a href="/" target="_blank"><img  src="//sstatic1.histats.com/0.gif?5069037&101" alt="website hit counter" border="0"></a></noscript>
+<noscript><a href="/" target="_blank"><img  src="//sstatic1.histats.com/0.gif?5069037&101" alt="free web site hit counter" border="0"></a></noscript>
 <!-- Histats.com  END  -->
 
 </html>
